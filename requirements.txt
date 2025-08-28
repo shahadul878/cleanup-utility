@@ -1,0 +1,5 @@
+tkinter
+psutil==5.9.6
+send2trash==1.8.2
+schedule==1.2.0
+
